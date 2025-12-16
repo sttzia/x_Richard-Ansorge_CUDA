@@ -1,0 +1,55 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CUDA Make",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat\" && make dbg=1"
+      ],
+      "options": {
+        "env": {
+          "PATH": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin;${env:PATH}"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$nvcc"]
+    },
+    {
+      "label": "CUDA: Build nsight_test.cu",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat\" && nvcc -allow-unsupported-compiler ${file} -o ${fileDirname}\\${fileBasenameNoExtension}.exe"
+      ],
+      "options": {
+        "env": {
+          "PATH": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin;${env:PATH}"
+        }
+      },
+      "group": "build",
+      "problemMatcher": ["$nvcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "CUDA: Build and Run",
+      "type": "shell",
+      "dependsOn": ["CUDA: Build nsight_test.cu"],
+      "command": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+# Windows executable files
+*.exe
+
+# Windows linker export files
+*.exp
+
+# Windows static library files
+*.lib
+
+# CUDA compilation byproducts
+*.obj
+*.pdb
+*.ilk
+
+# Visual Studio temporary files
+*.suo
+*.user
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Mac crap
+.DS_Store

@@ -1,0 +1,33 @@
+{
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "[cuda-cpp]": {
+    "editor.defaultFormatter": "nvidia.nsight-vscode-edition"
+  },
+  "files.associations": {
+    "*.cu": "cuda-cpp",
+    "*.cuh": "cuda-cpp"
+  },
+  "editor.formatOnSave": true,
+  "C_Cpp.errorSquiggles": "disabled",
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\msys64\\mingw64\\bin;${env:PATH}"
+  },
+  "cSpell.words": [
+    "cuda",
+    "stdlib",
+    "cout",
+    "endl",
+    "cudaMemcpy",
+    "cudaMalloc",
+    "nsight",
+    "VCVARS",
+    "NVCC",
+    "cxtimers",
+    "cstdio",
+    "cstdlib",
+    "sqrtf",
+    "atoi",
+    "Ansorge",
+    "nvcuda"
+  ]
+}
